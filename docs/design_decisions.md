@@ -66,6 +66,7 @@ exercise this.
 | `adc_clk_gen` | extra `endmodule` | syntax error |
 | `ramp_gen` | 21-bit counter with only 20 bits used, output without an initial value | cosmetic; fixed |
 | top levels | old port names after the switch to the lab constraint names | elaboration errors ("cannot find port 'Vo'"), fixed by replacing the top files |
+| Board B project | older constraint file without the M1 / J12 lines | implementation stopped at placement ("2 unplaced IO ports"); fixed by using `constraints/boardB.xdc` |
 
 ## 8. Verification approach
 
