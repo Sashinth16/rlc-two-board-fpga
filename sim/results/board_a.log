@@ -1,0 +1,10 @@
+==== Board A (top_source) test start ====
+PASS  duty 00 : period = 100000 clk (1 ms), high = 30000 clk (30 %)
+PASS  duty 01 : period = 100000 clk (1 ms), high = 50000 clk (50 %)
+PASS  duty 10 : period = 100000 clk (1 ms), high = 70000 clk (70 %)
+PASS  duty 11 : period = 100000 clk (1 ms), high = 90000 clk (90 %)
+PASS  dac_clk : period = 4 clk = 40 ns (25 MHz)
+PASS  PWM mode : DAC only 0 / 4095 and always matching Q1
+PASS  ramp mode : full sweep 0..4095, +1 steps, 1 wrap(s)
+==== Board A : ALL TESTS PASSED ====
+sim/tb_top_source.v:139: $finish called at 22000110000 (1ps)

@@ -1,0 +1,27 @@
+# Vivado generated files (projects are rebuilt from rtl/, sim/ and constraints/)
+*.jou
+*.log
+!sim/results/*.log
+*.str
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+.Xil/
+xsim.dir/
+webtalk*
+*.wdb
+*.pb
+# Icarus / build outputs
+sim/build/
+*.vcd
+*.vvp
+scripts/trace/ts
+scripts/trace/tp
+scripts/trace/tsys
+# OS / editor
+.DS_Store
+Thumbs.db
+__pycache__/

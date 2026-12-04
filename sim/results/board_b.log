@@ -1,0 +1,9 @@
+==== Board B (top_plant) test start ====
+PASS  dac_clk : period 4 clk = 40 ns (25 MHz)
+PASS  pass-through : DAC only 2048 (q=0) and 3071 (q=1)
+      ... filter mode, 50 % duty: settling 40 ms
+PASS  filter 50 % : output avg v = 0.467 (expect ~0.47), ripple 2468..2594
+      ... filter mode, 70 % duty: settling 40 ms
+PASS  filter 70 % : output avg v = 0.683 (expect ~0.67), ripple 2689..2803
+==== Board B : ALL TESTS PASSED ====
+sim/tb_top_plant.v:111: $finish called at 102300000000 (1ps)
