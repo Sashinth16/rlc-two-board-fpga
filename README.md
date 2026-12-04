@@ -36,8 +36,9 @@ settles at about D x V_in, ringing at the RLC's ~159 Hz resonance.*
 ## System overview
 
 ```mermaid
-flowchart LR
+flowchart TB
     subgraph A["Board A : source / switch (top_source)"]
+        direction LR
         SWA["SW1 mode<br/>SW2, SW3 duty"] --> SYA[sync2]
         SYA --> PWM["pwm_gen<br/>1 kHz, 30/50/70/90 %"]
         SYA --> DOA[dac_out]
@@ -48,6 +49,7 @@ flowchart LR
     end
     DOA -- "q  (Q1 pin, header G13)" --> SYB
     subgraph B["Board B : plant (top_plant)"]
+        direction LR
         SWB["SW1 mode"] --> SYB[sync2]
         SYB --> IG["input_generator<br/>V_in = q ? 0.999 : 0"]
         IG --> F["Filter.v<br/>series RLC, 10 kHz"]
