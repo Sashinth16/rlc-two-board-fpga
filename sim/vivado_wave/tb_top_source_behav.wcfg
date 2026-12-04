@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_top_source_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_top_source" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000000 ms"></ZoomStartTime>
+      <ZoomEndTime time="22.000110001 ms"></ZoomEndTime>
+      <Cursor1Time time="22.000110000 ms"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="207"></NameColumnWidth>
+      <ValueColumnWidth column_width="279"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="25" />
+   <wvobject fp_name="/tb_top_source/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/sw_mode" type="logic">
+      <obj_property name="ElementShortName">sw_mode</obj_property>
+      <obj_property name="ObjectShortName">sw_mode</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/sw_duty" type="array">
+      <obj_property name="ElementShortName">sw_duty[1:0]</obj_property>
+      <obj_property name="ObjectShortName">sw_duty[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/dac_clk" type="logic">
+      <obj_property name="ElementShortName">dac_clk</obj_property>
+      <obj_property name="ObjectShortName">dac_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/dac_data" type="array">
+      <obj_property name="ElementShortName">dac_data[11:0]</obj_property>
+      <obj_property name="ObjectShortName">dac_data[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/q1" type="logic">
+      <obj_property name="ElementShortName">q1</obj_property>
+      <obj_property name="ObjectShortName">q1</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/cyc" type="array">
+      <obj_property name="ElementShortName">cyc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cyc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/q1_d" type="logic">
+      <obj_property name="ElementShortName">q1_d</obj_property>
+      <obj_property name="ObjectShortName">q1_d</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/dclk_d" type="logic">
+      <obj_property name="ElementShortName">dclk_d</obj_property>
+      <obj_property name="ObjectShortName">dclk_d</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/t_rise" type="array">
+      <obj_property name="ElementShortName">t_rise[31:0]</obj_property>
+      <obj_property name="ObjectShortName">t_rise[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/t_fall" type="array">
+      <obj_property name="ElementShortName">t_fall[31:0]</obj_property>
+      <obj_property name="ObjectShortName">t_fall[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/last_period" type="array">
+      <obj_property name="ElementShortName">last_period[31:0]</obj_property>
+      <obj_property name="ObjectShortName">last_period[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/last_high" type="array">
+      <obj_property name="ElementShortName">last_high[31:0]</obj_property>
+      <obj_property name="ObjectShortName">last_high[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/dclk_rise" type="array">
+      <obj_property name="ElementShortName">dclk_rise[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dclk_rise[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/dclk_period" type="array">
+      <obj_property name="ElementShortName">dclk_period[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dclk_period[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/dclk_bad" type="array">
+      <obj_property name="ElementShortName">dclk_bad[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dclk_bad[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/lvl_bad" type="array">
+      <obj_property name="ElementShortName">lvl_bad[31:0]</obj_property>
+      <obj_property name="ObjectShortName">lvl_bad[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/match_bad" type="array">
+      <obj_property name="ElementShortName">match_bad[31:0]</obj_property>
+      <obj_property name="ObjectShortName">match_bad[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/errors" type="array">
+      <obj_property name="ElementShortName">errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">errors[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/ramp_on" type="logic">
+      <obj_property name="ElementShortName">ramp_on</obj_property>
+      <obj_property name="ObjectShortName">ramp_on</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/rmin" type="array">
+      <obj_property name="ElementShortName">rmin[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rmin[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/rmax" type="array">
+      <obj_property name="ElementShortName">rmax[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rmax[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/rstep_bad" type="array">
+      <obj_property name="ElementShortName">rstep_bad[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rstep_bad[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/rwraps" type="array">
+      <obj_property name="ElementShortName">rwraps[31:0]</obj_property>
+      <obj_property name="ObjectShortName">rwraps[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_source/rprev" type="array">
+      <obj_property name="ElementShortName">rprev[11:0]</obj_property>
+      <obj_property name="ObjectShortName">rprev[11:0]</obj_property>
+   </wvobject>
+</wave_config>

@@ -26,9 +26,10 @@ settles at about D x V_in, ringing at the RLC's ~159 Hz resonance.*
 |---|---|
 | RTL for both boards | Complete |
 | Module-level verification | Every module simulated against its specification |
-| Board-level verification | Self-checking testbenches for both top levels: **all tests pass** (Icarus Verilog; Board B also run in Vivado xsim) |
+| Board-level verification | Self-checking testbenches for both top levels: **all tests pass** in Vivado xsim and Icarus Verilog |
 | System-level verification | Board A + Board B simulated together over the GPIO link: **passes** |
-| Synthesis / implementation | See [`reports/`](reports/) |
+| Elaboration | RTL schematics in [`images/vivado/`](images/vivado/) |
+| Synthesis / implementation | Bitstreams generated; reports to be added in [`reports/`](reports/) |
 | Hardware bring-up | **Pending**: the bench procedure is in [`docs/bringup_plan.md`](docs/bringup_plan.md) |
 
 ---
@@ -98,6 +99,27 @@ Board A: duty 00/01/10/11 -> 30/50/70/90 % (period 1 ms) | dac_clk 25 MHz | PWM 
 Board B: dac_clk 25 MHz | pass-through 2048/3071 | filter 50 % -> v = 0.467 | filter 70 % -> v = 0.683            ALL TESTS PASSED
 ```
 
+### Vivado
+
+| Board A: testbench in Vivado xsim | Board B: testbench in Vivado xsim |
+|---|---|
+| ![A console](images/vivado/board_a_tb_console.png) | ![B console](images/vivado/board_b_tb_console.png) |
+
+| Board A: RTL schematic | Board B: RTL schematic |
+|---|---|
+| ![A schematic](images/vivado/board_a_rtl_schematic.png) | ![B schematic](images/vivado/board_b_rtl_schematic.png) |
+
+More waveforms and captions: [`images/vivado/`](images/vivado/).
+
+---
+
+## Hardware
+
+![Bench setup](images/hardware/bench_setup.jpg)
+
+*Bench in the EPM Lab: three Spartan-7 control cards, a mixed-domain oscilloscope and a
+triple-channel DC supply. More photos and a description of the card: [`images/hardware/`](images/hardware/).*
+
 ---
 
 ## Repository layout
@@ -109,7 +131,7 @@ rtl/
   board_b/       top_plant.v, samp_gen.v, dac_format.v, Filter.v*, input_generator.v*
   adc_reserved/  adc_clk_gen.v, adc_capture.v            (verified, not used in this version)
 constraints/     boardA.xdc, boardB.xdc                  (lab constraint file, lines only commented in/out)
-sim/             tb_top_source.v, tb_top_plant.v, run_sim.sh, results/
+sim/             tb_top_source.v, tb_top_plant.v, run_sim.sh, results/, vivado_wave/ (.wcfg)
 scripts/         trace testbenches + make_plots.py (regenerates images/simulation/)
 docs/            architecture, modules, fixed-point filter, design decisions, Vivado setup, bring-up plan
 reports/         Vivado utilization and timing reports

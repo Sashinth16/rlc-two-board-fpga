@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_top_plant_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_top_plant" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000000 ms"></ZoomStartTime>
+      <ZoomEndTime time="102.300000001 ms"></ZoomEndTime>
+      <Cursor1Time time="102.300000000 ms"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="207"></NameColumnWidth>
+      <ValueColumnWidth column_width="263"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="18" />
+   <wvobject fp_name="/tb_top_plant/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_plant/sw_mode" type="logic">
+      <obj_property name="ElementShortName">sw_mode</obj_property>
+      <obj_property name="ObjectShortName">sw_mode</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_plant/dac_clk" type="logic">
+      <obj_property name="ElementShortName">dac_clk</obj_property>
+      <obj_property name="ObjectShortName">dac_clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_plant/duty_pct" type="array">
+      <obj_property name="ElementShortName">duty_pct[31:0]</obj_property>
+      <obj_property name="ObjectShortName">duty_pct[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_plant/cyc" type="array">
+      <obj_property name="ElementShortName">cyc[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cyc[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_plant/dc_d" type="logic">
+      <obj_property name="ElementShortName">dc_d</obj_property>
+      <obj_property name="ObjectShortName">dc_d</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_plant/dc_rise" type="array">
+      <obj_property name="ElementShortName">dc_rise[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dc_rise[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_plant/dc_per" type="array">
+      <obj_property name="ElementShortName">dc_per[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dc_per[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_plant/meas_on" type="logic">
+      <obj_property name="ElementShortName">meas_on</obj_property>
+      <obj_property name="ObjectShortName">meas_on</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_plant/dmin" type="array">
+      <obj_property name="ElementShortName">dmin[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dmin[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_plant/dmax" type="array">
+      <obj_property name="ElementShortName">dmax[31:0]</obj_property>
+      <obj_property name="ObjectShortName">dmax[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_plant/other" type="array">
+      <obj_property name="ElementShortName">other[31:0]</obj_property>
+      <obj_property name="ObjectShortName">other[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_plant/n" type="array">
+      <obj_property name="ElementShortName">n[31:0]</obj_property>
+      <obj_property name="ObjectShortName">n[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_plant/sum" type="other">
+      <obj_property name="ElementShortName">sum</obj_property>
+      <obj_property name="ObjectShortName">sum</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_plant/avg_v" type="other">
+      <obj_property name="ElementShortName">avg_v</obj_property>
+      <obj_property name="ObjectShortName">avg_v</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_plant/errors" type="array">
+      <obj_property name="ElementShortName">errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">errors[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_plant/dut/Vo" type="array">
+      <obj_property name="ElementShortName">Vo[11:0]</obj_property>
+      <obj_property name="ObjectShortName">Vo[11:0]</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">100</obj_property>
+      <obj_property name="Radix">REALRADIX</obj_property>
+      <obj_property name="radix_realType">SIGNEDFIXEDPOINTRADIX</obj_property>
+      <obj_property name="radix_fractionWidth">11</obj_property>
+      <obj_property name="radix_otherWidth">0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_top_plant/dac_data" type="array">
+      <obj_property name="ElementShortName">dac_data[11:0]</obj_property>
+      <obj_property name="ObjectShortName">dac_data[11:0]</obj_property>
+      <obj_property name="WaveformStyle">STYLE_ANALOG</obj_property>
+      <obj_property name="CellHeight">100</obj_property>
+   </wvobject>
+</wave_config>
