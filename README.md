@@ -29,7 +29,8 @@ settles at about D x V_in, ringing at the RLC's ~159 Hz resonance.*
 | Board-level verification | Self-checking testbenches for both top levels: **all tests pass** in Vivado xsim and Icarus Verilog |
 | System-level verification | Board A + Board B simulated together over the GPIO link: **passes** |
 | Elaboration | RTL schematics in [`images/vivado/`](images/vivado/) |
-| Synthesis / implementation | Bitstreams generated; reports to be added in [`reports/`](reports/) |
+| Board A implementation | **Timing met at 100 MHz (WNS +7.1 ns)**, 25 LUTs, 82 FFs, 36 mW, bitstream generated: [`reports/`](reports/) |
+| Board B synthesis | 120 LUTs, 48 FFs, 3 DSP slices: [`reports/`](reports/). Implementation re-run pending (constraint-file fix, see reports) |
 | Hardware bring-up | **Pending**: the bench procedure is in [`docs/bringup_plan.md`](docs/bringup_plan.md) |
 
 ---
